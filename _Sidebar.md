@@ -2,7 +2,7 @@
 
 ## Project
 
-- [Feature List]()
+- [Feature List](https://github.com/twosome0710/twiger/wiki/Feature-List)
 - [API 명세]()
 - [DB 설계]()
 
