@@ -13,9 +13,4 @@
 - [DevOps/MLOps]()
 - [Others]()
 
-## Rules
-
-- [Commits & Branches 전략]()
-- [코드 스타일 규칙]()
-
 ## Others
