@@ -4,14 +4,14 @@
 - HTTP method: POST
 - request body
 
-    ```
-    {
-        email: STRING,
-        passowrd: STRING,
-        name: STRING,
-        birth: DATE // 0000-00-00
-    }
-    ```
+```
+{
+    email: STRING,
+    passowrd: STRING,
+    name: STRING,
+    birth: DATE // 0000-00-00
+}
+```
 
 ## Response
 
