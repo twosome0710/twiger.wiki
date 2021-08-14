@@ -1,7 +1,7 @@
 - [메인페이지](https://github.com/twosome0710/twiger/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80)
 - [회원가입](https://github.com/twosome0710/twiger/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 - [로그인](https://github.com/twosome0710/twiger/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-- [로그인 후 메인]()
+- [로그인 후 메인](https://github.com/twosome0710/twiger/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%ED%9B%84-%EB%A9%94%EC%9D%B8)
 - [프로필 화면]()
 - [트윗 상세보기]()
 - [로그아웃]()
