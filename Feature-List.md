@@ -5,6 +5,6 @@
 - [프로필 화면](https://github.com/twosome0710/twiger/wiki/%ED%94%84%EB%A1%9C%ED%95%84-%ED%99%94%EB%A9%B4)
 - [트윗 상세보기](https://github.com/twosome0710/twiger/wiki/%ED%8A%B8%EC%9C%97-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0)
 - [로그아웃](https://github.com/twosome0710/twiger/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
-- [트윗 검색]()
+- [트윗 검색](https://github.com/twosome0710/twiger/wiki/%ED%8A%B8%EC%9C%97-%EA%B2%80%EC%83%89)
 - [트윗 작성]()
 - [다른 사람 프로필]()
