@@ -8,7 +8,7 @@
 
 ## Tech Share
 
-- [Backend]()
+- [Backend](https://github.com/twosome0710/twiger/wiki/%5BTech-Share%5D-Backend)
 - [Frontend]()
 - [DevOps/MLOps]()
 - [Others]()
