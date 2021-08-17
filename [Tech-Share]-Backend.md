@@ -1,1 +1,1 @@
-- [더 나은 인증을 위해서]()
+- [더 나은 인증을 위해서](https://github.com/twosome0710/twiger/wiki/%EB%8D%94-%EB%82%98%EC%9D%80-%EC%9D%B8%EC%A6%9D%EC%9D%84-%EC%9C%84%ED%95%B4%EC%84%9C)
