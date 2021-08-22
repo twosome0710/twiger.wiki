@@ -1,1 +1,1 @@
-- [SVG 기본]()
+- [SVG 기본](https://kkole3897.notion.site/SVG-ada25ddf30dd4538a71ce186403e7024)
